@@ -1,0 +1,15 @@
+{
+  "name": "minidev",
+  "owner": {
+    "name": "MiniDev",
+    "email": "help@heyminidev.shop"
+  },
+  "plugins": [
+    {
+      "name": "minidev",
+      "source": "./",
+      "description": "A tiny orange guy for Claude Code: status line, done notification and terminal animations."
+    }
+  ],
+  "description": "MiniDev, a tiny orange guy for Claude Code: status line, done notification and terminal animations."
+}
