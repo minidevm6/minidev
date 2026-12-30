@@ -1,6 +1,6 @@
 {
   "name": "minidev",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "A tiny orange guy for Claude Code: a status line that shows how full the context is and how much of your 5-hour and weekly limits is gone, a notification when Claude finishes, and seven terminal animations. Bash only, never goes online.",
   "author": {
     "name": "MiniDev",

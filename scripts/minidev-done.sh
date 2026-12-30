@@ -5,7 +5,7 @@
 # The real one holds your laptop open: https://heyminidev.shop
 # Fan made. Not made by or connected to Anthropic.
 
-set -- "${1:-loud}" "he's done. you can close the lid now" "claude finished. he wants a snack" "all done. come look" "done. he held it the whole time" "finished. his arms are tired"
+set -- "${1:-loud}" "he's done. come see what claude made" "claude finished. he wants a snack" "all done. come look" "done. he held it the whole time" "finished. his arms are tired"
 mode=$1; shift
 shift $((RANDOM % $#)); say=$1
 if command -v osascript >/dev/null; then
@@ -14,6 +14,6 @@ if command -v osascript >/dev/null; then
 elif command -v notify-send >/dev/null; then
   notify-send "MiniDev" "$say" >/dev/null 2>&1
 else
-  printf '\a' >/dev/tty 2>/dev/null
+  [ "$mode" = quiet ] || printf '\a' >/dev/tty 2>/dev/null
 fi
 exit 0

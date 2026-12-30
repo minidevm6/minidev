@@ -8,7 +8,7 @@ A tiny orange guy who sits in your terminal while Claude works.
 - **Done notification.** A small pop when Claude finishes a turn. Off until you say yes.
 - **Seven terminal shows.** `walk`, `spin`, `rain`, `boom`, `army`, `fire`, `ship`.
 
-Bash and awk only. No installs, no network, nothing saved. Each file is short enough to read first.
+Plain Bash and the tools your system already has (awk, sed, date). The scripts run on your machine, never go online and save nothing. Setup copies them into `~/.claude/` and edits the status line in your `settings.json`. Each file is short enough to read first.
 
 ## Install as a plugin
 
@@ -20,15 +20,24 @@ Bash and awk only. No installs, no network, nothing saved. Each file is short en
 
 `/minidev:setup shades`, `heart` or `wizard` changes his look. `/minidev:setup off` takes him out of the status line. Setup asks before it turns on the done notification.
 
+Already have a status line? Setup asks before replacing it, keeps a copy, and `off` puts yours back.
+
+If Claude Code can't find `/minidev:setup`, run `/reload-plugins` or start a new session.
+
 ## Or by hand
 
 ```bash
-curl -o ~/.claude/minidev.sh https://heyminidev.shop/minidev.sh
+git clone https://github.com/minidevm6/minidev.git
+cd minidev
+less scripts/minidev.sh
+cp -i scripts/minidev.sh ~/.claude/minidev.sh
 ```
 
 Then in Claude Code: `/statusline use this command: bash ~/.claude/minidev.sh`
 
 ## Just the shows
+
+From the cloned folder:
 
 ```bash
 bash scripts/minidev-fx.sh fire wizard
