@@ -1,9 +1,19 @@
 {
   "name": "minidev",
-  "version": "1.1.0",
-  "description": "A tiny orange guy for Claude Code: a three-line status line that shows how full the context is, a notification when Claude finishes, and seven terminal animations. Bash only, never goes online.",
-  "author": { "name": "MiniDev", "url": "https://heyminidev.shop" },
+  "version": "1.2.0",
+  "description": "A tiny orange guy for Claude Code: a status line that shows how full the context is and how much of your 5-hour and weekly limits is gone, a notification when Claude finishes, and seven terminal animations. Bash only, never goes online.",
+  "author": {
+    "name": "MiniDev",
+    "url": "https://heyminidev.shop"
+  },
   "homepage": "https://heyminidev.shop/terminal",
   "license": "MIT",
-  "keywords": ["statusline", "notification", "hook", "terminal", "animation", "mascot"]
+  "keywords": [
+    "statusline",
+    "notification",
+    "hook",
+    "terminal",
+    "animation",
+    "mascot"
+  ]
 }

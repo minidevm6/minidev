@@ -4,7 +4,7 @@ A tiny orange guy who sits in your terminal while Claude works.
 
 ![MiniDev in a terminal](assets/demo.gif)
 
-- **Status line.** Three lines: him, the model and folder, and how full the context is. He gets more worried as it fills up.
+- **Status line.** Three lines: him, the model and folder, and how full the context is. On Pro, Max and Ultra it also shows your 5-hour limit, when it resets, and your week. He gets more worried as they fill up.
 - **Done notification.** A small pop when Claude finishes a turn. Off until you say yes.
 - **Seven terminal shows.** `walk`, `spin`, `rain`, `boom`, `army`, `fire`, `ship`.
 
@@ -18,7 +18,7 @@ Bash and awk only. No installs, no network, nothing saved. Each file is short en
 /minidev:setup
 ```
 
-`/minidev:setup shades` or `heart` changes his look. `/minidev:setup off` takes him out of the status line. Setup asks before it turns on the done notification.
+`/minidev:setup shades`, `heart` or `wizard` changes his look. `/minidev:setup off` takes him out of the status line. Setup asks before it turns on the done notification.
 
 ## Or by hand
 

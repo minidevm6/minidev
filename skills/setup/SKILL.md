@@ -4,7 +4,7 @@ description: Put MiniDev in the Claude Code status line, turn on his done notifi
 disable-model-invocation: true
 ---
 
-Set up MiniDev. The word after the command is the look: `classic` (default), `shades`, `heart`, or `off` to remove him.
+Set up MiniDev. The word after the command is the look: `classic` (default), `shades`, `heart`, `wizard`, or `off` to remove him.
 
 1. Read `~/.claude/settings.json`. If it already has a `statusLine` that is not MiniDev, show it to the user and ask before replacing it.
 2. Copy `${CLAUDE_PLUGIN_ROOT}/scripts/minidev.sh` to `~/.claude/minidev.sh`.
